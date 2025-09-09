@@ -1,0 +1,793 @@
+@media screen and (max-width:1400px) {
+    .about-info-image {
+        height: 500px;
+    }
+}
+
+
+@media screen and (max-width:1200px) {
+    .banner-left {
+        padding: 50px 0;
+    }
+
+    .banner-heading {
+        font-size: 60px;
+    }
+
+    .banner-left p {
+        font-size: 20px;
+    }
+
+    .about-info-image {
+        height: 450px;
+    }
+
+    .key-features-text {
+        min-height: 170px;
+    }
+
+    .make-choices-wrapper p {
+        font-size: 20px;
+    }
+
+    .our-tips-text h2 {
+        font-size: 70px;
+        max-width: 600px;
+    }
+
+    .banner-text-container h1 {
+        font-size: 50px;
+    }
+}
+@media screen and (max-width:1100px){
+    .how-works-cards {
+        width: 47%;
+    }
+
+    .how-works-cards:nth-child(3),
+    .how-works-cards:nth-child(4) {
+        margin-top: 40px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .banner-heading {
+        font-size: 40px;
+        max-width: 330px;
+    }
+
+    .about-info-text h3 {
+        font-size: 22px;
+    }
+
+    .about-info-image {
+        height: 400px;
+    }
+
+    h2.section-heading {
+        font-size: 55px;
+    }
+
+    .key-features-images {
+        width: 48%;
+    }
+
+    .key-features-images:last-child {
+        margin: 40px auto 0 auto;
+        width: 70%;
+    }
+
+.py-10{
+    padding:70px 0 ;
+}
+
+    .how-works-cards p {
+        font-size: 17px;
+    }
+
+    .common-images-wrapper img {
+        height: 550px;
+    }
+
+    .pb-10 {
+        padding-bottom: 60px;
+    }
+
+    .make-choices-wrapper p {
+        font-size: 19px;
+    }
+
+    .our-tips-text h2 {
+        font-size: 60px;
+        max-width: 500px;
+    }
+
+    .our-tips-image {
+        height: 500px;
+    }
+
+    .newsletter-wrapper h3 {
+        max-width: 700px;
+        font-size: 32px;
+    }
+
+    .pages-intro-text-wrapper p {
+        font-size: 18px;
+    }
+
+    .tips-sports-image {
+        height: 350px;
+    }
+
+    .sports-tips-text p {
+        font-size: 18px;
+    }
+
+    .sports-tips-text h3 {
+        font-size: 27px;
+    }
+
+    .others span.pink {
+        font-size: 17px;
+    }
+
+    .info-group p {
+        font-size: 17px;
+    }
+
+    .banner-text-container h1 {
+        font-size: 45px;
+    }
+
+    .banner-image-wrapper {
+        height: 380px;
+    }
+}
+
+
+
+
+@media screen and (max-width:767px) {
+    .navigation-menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+        width: 100%;
+        padding: 50px;
+        background-color: black;
+        transform: translateX(-100%);
+        transition: all 0.3s linear;
+        z-index: 100;
+        color: #fff;
+        flex-direction: column;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    .menuToggle .navigation-menu {
+        transform: translateX(0);
+        justify-content: flex-start;
+    }
+
+    .navigation-menu ul {
+        flex-direction: column;
+
+    }
+
+    .hamburger-icon {
+        display: block;
+    }
+
+    .close-menu-icon {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        display: block;
+        text-align: end;
+        z-index: 55;
+        font-size: 21px;
+        height: 20px;
+        width: 20px;
+    }
+
+    .close-menu-icon img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .banner-left,
+    .banner-right {
+        width: 100%;
+    }
+
+    .banner-wrapper {
+        flex-direction: column-reverse;
+    }
+
+    .foreground-image {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .banner-left {
+        padding: 30px 0px;
+    }
+
+    .banner-heading {
+        font-size: 50px;
+    }
+
+    .banner-right {
+        padding: 0px 0 20px 0;
+    }
+
+    .banner-heading {
+        font-size: 50px;
+        max-width: 380px;
+    }
+
+    .banner-left p {
+        font-size: 18px;
+    }
+
+    .about-info-text h3 {
+        font-size: 20px;
+    }
+
+    .about-info-image {
+        height: 350px;
+    }
+
+    h2.section-heading {
+        font-size: 45px;
+    }
+
+    .key-features-images-inner {
+        height: 200px;
+        width: 200px;
+    }
+
+    .key-features-images img {
+        height: 85px;
+        width: 85px;
+    }
+
+    .toggle-container button {
+        font-size: 17px;
+    }
+
+    .key-features-text {
+        min-height: 190px;
+    }
+
+    .py-5 {
+        padding: 30px 0;
+    }
+
+    .how-works-cards h3 {
+        font-size: 24px;
+    }
+
+    .how-works-cards p {
+        font-size: 16px;
+    }
+
+    .common-images-wrapper img {
+        height: 450px;
+    }
+
+    .make-choices-wrapper p {
+        font-size: 18px;
+    }
+
+    .pb-5 {
+        padding-bottom: 30px;
+    }
+
+    .our-tips-text h2 {
+        font-size: 50px;
+        max-width: 400px;
+    }
+
+    .our-tips-image {
+        height: 450px;
+    }
+
+    .newsletter-wrapper h3 {
+        max-width: 450px;
+        font-size: 30px;
+    }
+
+    input.newsletter-input {
+        width: 60%;
+        font-size: 15px;
+        padding: 11px 25px;
+    }
+
+    .butn {
+        padding: 11px 25px;
+        margin-top: 15px;
+        font-size: 15px;
+    }
+
+    .site-footer .footer-section ul li a {
+        font-size: 15px;
+    }
+
+    .footer-logo {
+        width: 100%;
+        margin-bottom: 35px;
+    }
+
+    .footer-navigation {
+        width: 55%;
+    }
+
+    .footer-social {
+        width: 45%;
+        text-align: center;
+    }
+
+    .pages-intro-text-wrapper p {
+        font-size: 17px;
+    }
+
+    .tips-sports-image {
+        height: 300px;
+    }
+
+    .sports-tips-item:nth-child(odd) {
+        flex-direction: row;
+    }
+
+    .sports-tips-image,
+    .sports-tips-text {
+        width: 100%;
+    }
+
+    .sports-tips-text h3 {
+        font-size: 28px;
+    }
+
+    .sports-tips-text p {
+        font-size: 17px;
+    }
+
+    .others span.pink {
+        font-size: 16px;
+    }
+
+    .info-group h3 {
+        font-size: 27px;
+    }
+
+    .info-group p {
+        font-size: 16px;
+    }
+
+    .banner-text-container h1 {
+        font-size: 40x;
+    }
+
+    .banner-image-wrapper {
+        height: 340px;
+    }
+    .sub-pages-group h3 {
+        font-size: 26px;
+    }
+    .sub-pages-group p {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width:575px) {
+    .key-features-images {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+
+    .key-features-images:last-child {
+        margin-bottom: 0px;
+    }
+
+    .key-features-text {
+        max-width: 80%;
+        margin: 0 auto;
+    }
+
+    .banner-heading {
+        font-size: 40px;
+        max-width: 320px;
+    }
+
+    .banner-left p {
+        font-size: 17px;
+    }
+
+    .banner-btn {
+        font-size: 15px;
+    }
+
+    .py-7 {
+        padding: 45px 0;
+    }
+
+    .pt-7 {
+        padding-top: 45px;
+    }
+
+    .about-info-text h3 {
+        font-size: 18px;
+    }
+
+    .about-info-image {
+        height: 350px;
+    }
+
+    h2.section-heading {
+        font-size: 35px;
+    }
+
+    .key-features-images-inner {
+        height: 200px;
+        width: 200px;
+    }
+
+    .key-features-images img {
+        height: 85px;
+        width: 85px;
+    }
+
+    .py-5 {
+        padding: 30px 0;
+    }
+
+    .toggle-container button {
+        font-size: 16px;
+    }
+    .py-10{
+        padding:50px 0 ;
+    }
+
+    .form-box input {
+        font-size: 15px;
+    }
+
+    .key-features-text:last-child {
+        max-width: 100%;
+    }
+
+    .how-works-cards h3 {
+        font-size: 22px;
+    }
+
+    .how-works-cards p {
+        font-size: 15px;
+    }
+
+    .common-images-wrapper img {
+        height: 350px;
+    }
+
+    .make-choices-wrapper p {
+        font-size: 17px;
+    }
+
+    .our-tips-text h2 {
+        font-size: 40px;
+        max-width: 350px;
+    }
+
+    .our-tips-image {
+        height: 350px;
+    }
+
+    .newsletter-wrapper h3 {
+        max-width: 400px;
+        font-size: 25px;
+    }
+
+    input.newsletter-input {
+        width: 80%;
+        font-size: 14px;
+        padding: 9px 25px;
+        border-radius: 25px;
+    }
+
+    .butn {
+        padding: 11px 25px;
+        margin-top: 15px;
+        font-size: 15px;
+        border-radius: 25px;
+    }
+
+    .site-footer .footer-section ul li a {
+        font-size: 14px;
+    }
+
+    .footer-copyright p {
+        font-size: 13px;
+    }
+
+    .pages-intro-text-wrapper p {
+        font-size: 15px;
+    }
+
+    .tips-sports-image {
+        height: 250px;
+    }
+
+    .sports-tips-text {
+        padding: 10px;
+    }
+
+    .sports-tips-text h3 {
+        font-size: 26px;
+    }
+
+    .sports-tips-text p {
+        font-size: 16px;
+    }
+
+    .others span.pink {
+        font-size: 15px;
+    }
+
+    .info-group h3 {
+        font-size: 25px;
+    }
+
+    .info-group p {
+        font-size: 15px;
+    }
+
+    .banner-text-container h1 {
+        font-size: 35px;
+    }
+
+    .banner-image-wrapper {
+        height: 300px;
+    }
+
+    .pages-intro-text-wrapper {
+        padding: 20px;
+    }
+
+    #contact input[type="text"],
+    #contact input[type="email"],
+    #contact input[type="tel"],
+    #contact input[type="url"],
+    #contact textarea,
+    #contact select,
+    #contact button[type="submit"] {
+        font-size: 15px;
+    }
+    .sub-pages-group h3 {
+        font-size: 24px;
+    }
+    .sub-pages-group p {
+        font-size: 15px;
+    }
+    .sub-pages-group {
+        padding: 20px 15px;
+    }
+    .key-features-images:last-child {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:480px) {
+    .hamburger-icon {
+        width: 25px;
+    }
+
+    .brand-logo img {
+        max-width: 150px;
+    }
+
+    .banner-heading {
+        font-size: 33px;
+        max-width: 300px;
+    }
+
+    .banner-left p {
+        font-size: 16px;
+    }
+
+    .banner-btn {
+        font-size: 14px;
+    }
+
+    .about-info-text h3 {
+        font-size: 16px;
+    }
+
+    .about-info-image {
+        height: 300px;
+    }
+
+    h2.section-heading {
+        font-size: 30px;
+    }
+
+    .key-features-images-inner {
+        height: 150px;
+        width: 150px;
+    }
+
+    .key-features-images img {
+        height: 70px;
+        width: 70px;
+    }
+
+    .key-features-text {
+        max-width: 100%;
+        margin: 0 auto;
+        min-height: 0;
+        padding: 20px 25px;
+    }  
+    .key-features-text p {
+        line-height: 1.3;
+    }
+
+    .toggle-container button {
+        font-size: 15px;
+    }
+
+    .form-box input {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    #login-panel button,
+    #signup-panel button {
+        width: auto;
+        font-size: 16px;
+        margin-top: 15px;
+    }
+
+    #login-panel,
+    #signup-panel {
+        padding-bottom: 35px;
+    }
+
+    .how-works-cards {
+        width: 100%;
+    }
+
+    .how-works-cards h3 {
+        font-size: 20px;
+    }
+
+    .how-works-cards:first-child {
+        margin-bottom: 40px;
+    }
+
+    .logo-item {
+        height: 100%;
+        width: 100%;
+        max-width: 70%;
+        margin: 20px auto;
+    }
+
+    .common-images-wrapper img {
+        height: 230px;
+    }
+
+    .make-choices-wrapper p {
+        font-size: 16px;
+    }
+
+    .our-tips-text h2 {
+        font-size: 35px;
+        max-width: 300px;
+    }
+
+    .our-tips-image {
+        height: 300px;
+    }
+
+    .newsletter-wrapper h3 {
+        max-width: 300px;
+        font-size: 20px;
+    }
+
+    input.newsletter-input {
+        width: 80%;
+        font-size: 14px;
+        padding: 9px 25px;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+
+    .footer-logo img {
+        max-width: 150px;
+    }
+
+    .footer-section h3 {
+        font-size: 23px;
+    }
+
+    .footer-navigation {
+        margin: 35px 0px;
+    }
+
+    .footer-logo {
+        margin-bottom: 0;
+    }
+
+    .footer-disclaimer p {
+        font-size: 14px;
+    }
+
+    .footer-copyright p {
+        font-size: 12px;
+    }
+
+    .pages-intro-text-wrapper p {
+        font-size: 14px;
+    }
+
+    .tips-sports-image {
+        height: 200px;
+    }
+
+    .sports-tips-text h3 {
+        font-size: 24px;
+        line-height: 1.4;
+    }
+
+    .sports-tips-text p {
+        font-size: 15px;
+    }
+
+    .others span.pink {
+        font-size: 14px;
+    }
+
+    .info-group h3 {
+        font-size: 21px;
+        line-height: 1.4;
+    }
+
+    .info-group p {
+        font-size: 14px;
+    }
+
+    .banner-text-container h1 {
+        font-size: 30px;
+    }
+
+    .banner-image-wrapper {
+        height: 260px;
+    }
+
+    #contact input[type="text"],
+    #contact input[type="email"],
+    #contact input[type="tel"],
+    #contact input[type="url"],
+    #contact textarea,
+    #contact select,
+    #contact button[type="submit"] {
+        font-size: 14px;
+    }
+    #contact button[type="submit"] {
+        width: auto;
+        padding: 11px 30px;
+        font-size: 14px;
+    }
+    .sub-pages-group h3 {
+        font-size: 21px;
+    }
+    .sub-pages-group p {
+        font-size: 14px;
+    }
+    .sub-pages-group p a {
+        font-size: 15px;
+    }
+
+}
